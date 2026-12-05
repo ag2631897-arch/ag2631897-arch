@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 370" width="1200" height="370" role="img" aria-label="Aryan Gautam — AI Systems Builder and Full-Stack Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060A14"/>
+      <stop offset="52%" stop-color="#0C1427"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+
+    <radialGradient id="gCyan" cx="18%" cy="46%" r="40%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="gMag" cx="78%" cy="22%" r="36%">
+      <stop offset="0%" stop-color="#E879F9" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#E879F9" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="gGold" cx="84%" cy="80%" r="38%">
+      <stop offset="0%" stop-color="#FACC15" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FACC15" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="42%" stop-color="#22D3EE"/>
+      <stop offset="72%" stop-color="#E879F9"/>
+      <stop offset="100%" stop-color="#FACC15"/>
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#E879F9" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#FACC15" stop-opacity="0.7"/>
+    </linearGradient>
+
+    <linearGradient id="botGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F0ABFC"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#334155" stroke-opacity="0.18" stroke-width="1"/>
+    </pattern>
+
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="clipCard">
+      <rect x="8" y="8" width="1184" height="354" rx="22"/>
+    </clipPath>
+
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+      .sans { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .float { animation: floatY 3.8s ease-in-out infinite; }
+      .wave { animation: waveHand 2.4s ease-in-out infinite; transform-origin: 204px 232px; }
+      .blink { animation: blinkEyes 4.6s ease-in-out infinite; }
+      .cursor { animation: blinkCur 1.05s steps(2, start) infinite; }
+      .pulse { animation: pulseDot 2.2s ease-in-out infinite; }
+      @keyframes floatY {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-7px); }
+      }
+      @keyframes waveHand {
+        0%, 100% { transform: rotate(0deg); }
+        25% { transform: rotate(-18deg); }
+        50% { transform: rotate(8deg); }
+        75% { transform: rotate(-14deg); }
+      }
+      @keyframes blinkEyes {
+        0%, 44%, 48%, 100% { opacity: 1; }
+        46% { opacity: 0.1; }
+      }
+      @keyframes blinkCur {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clipCard)">
+    <rect x="8" y="8" width="1184" height="354" rx="22" fill="url(#bg)"/>
+    <rect x="8" y="8" width="1184" height="354" fill="url(#grid)"/>
+    <rect x="8" y="8" width="1184" height="354" fill="url(#gCyan)"/>
+    <rect x="8" y="8" width="1184" height="354" fill="url(#gMag)"/>
+    <rect x="8" y="8" width="1184" height="354" fill="url(#gGold)"/>
+
+    <!-- Window chrome bar -->
+    <rect x="8" y="8" width="1184" height="42" fill="#0A1120" fill-opacity="0.9"/>
+    <line x1="8" y1="50" x2="1192" y2="50" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="38" cy="29" r="6" fill="#EF4444"/>
+    <circle cx="58" cy="29" r="6" fill="#F59E0B"/>
+    <circle cx="78" cy="29" r="6" fill="#22C55E"/>
+
+    <text x="600" y="33" text-anchor="middle" fill="#94A3B8" font-size="13" font-weight="600" class="mono">
+      aryan@github:~ — whoami
+    </text>
+
+    <!-- Status pill -->
+    <rect x="932" y="17" width="238" height="24" rx="12" fill="#0F172A" stroke="#22C55E" stroke-opacity="0.55"/>
+    <circle cx="949" cy="29" r="4" fill="#4ADE80" class="pulse"/>
+    <text x="961" y="33" fill="#86EFAC" font-size="11.2" font-weight="600" class="mono">
+      BUILDING AI AGENTS &amp; APPS
+    </text>
+
+    <!-- Subtle code constellations top-right -->
+    <g opacity="0.16" class="mono" font-size="11" fill="#94A3B8">
+      <text x="960" y="88">models.debate(n=4)</text>
+      <text x="960" y="106">voice.transcribe("hi-en")</text>
+      <text x="960" y="124">git.push("main") # clean</text>
+    </g>
+
+    <!-- Left Mascot Emblem -->
+    <g class="float">
+      <circle cx="152" cy="196" r="96" fill="#0F172A" fill-opacity="0.75" stroke="url(#borderGrad)" stroke-width="2.2"/>
+      <circle cx="152" cy="196" r="84" fill="none" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="5 6"/>
+
+      <!-- Antenna -->
+      <line x1="152" y1="126" x2="152" y2="108" stroke="#38BDF8" stroke-width="3.5" stroke-linecap="round"/>
+      <circle cx="152" cy="103" r="6" fill="#FACC15" filter="url(#glow)" class="pulse"/>
+
+      <!-- Headphones -->
+      <rect x="85" y="152" width="13" height="32" rx="6" fill="#38BDF8"/>
+      <rect x="206" y="152" width="13" height="32" rx="6" fill="#38BDF8"/>
+
+      <!-- Head -->
+      <rect x="96" y="128" width="112" height="80" rx="20" fill="#131C31" stroke="url(#botGrad)" stroke-width="3.5"/>
+      <rect x="108" y="142" width="88" height="36" rx="10" fill="#070B14" stroke="#334155" stroke-width="1.5"/>
+
+      <!-- Blinking Eyes -->
+      <g class="blink" filter="url(#glow)">
+        <rect x="120" y="150" width="24" height="20" rx="5" fill="#22D3EE" fill-opacity="0.18" stroke="#38BDF8" stroke-width="2"/>
+        <circle cx="132" cy="160" r="4.5" fill="#38BDF8"/>
+        <rect x="160" y="150" width="24" height="20" rx="5" fill="#22D3EE" fill-opacity="0.18" stroke="#38BDF8" stroke-width="2"/>
+        <circle cx="172" cy="160" r="4.5" fill="#38BDF8"/>
+      </g>
+
+      <!-- Big grin -->
+      <path d="M 133 190 Q 152 204 171 190" fill="none" stroke="#FACC15" stroke-width="3.3" stroke-linecap="round"/>
+
+      <!-- Body -->
+      <rect x="140" y="208" width="24" height="10" rx="3" fill="#475569"/>
+      <rect x="114" y="218" width="76" height="44" rx="14" fill="#131C31" stroke="url(#botGrad)" stroke-width="3"/>
+      <text x="152" y="245" text-anchor="middle" fill="#38BDF8" font-size="14" font-weight="700" class="mono">&lt;/&gt;</text>
+
+      <!-- Left resting arm -->
+      <path d="M 114 232 L 94 246" stroke="#E879F9" stroke-width="4.2" stroke-linecap="round"/>
+      <!-- Right waving arm! -->
+      <g class="wave">
+        <path d="M 190 232 L 214 212" stroke="#FACC15" stroke-width="4.5" stroke-linecap="round"/>
+        <circle cx="216" cy="210" r="4.5" fill="#FACC15"/>
+      </g>
+    </g>
+
+    <!-- Right Intro Content -->
+    <g transform="translate(286, 86)">
+      <text x="2" y="20" fill="#7DD3FC" font-size="14" font-weight="700" letter-spacing="1.6" class="mono">
+        HEY THERE, I'M
+      </text>
+
+      <text x="0" y="80" font-size="62" font-weight="900" letter-spacing="2" fill="url(#nameGrad)" class="sans">
+        ARYAN GAUTAM
+      </text>
+
+      <text x="2" y="116" fill="#F1F5F9" font-size="20.5" font-weight="700" class="sans">
+        AI Systems Builder  •  Full-Stack Engineer  •  Terminal Toolmaker
+      </text>
+
+      <text x="2" y="144" fill="#94A3B8" font-size="14.5" class="sans">
+        Making LLMs collaborate in parallel, shipping voice AI for Bharat, and building fast full-stack products.
+      </text>
+
+      <!-- Specialty Pills -->
+      <g transform="translate(0, 166)" class="mono" font-size="12" font-weight="700">
+        <rect x="0" y="0" width="152" height="30" rx="8" fill="#162033" stroke="#38BDF8" stroke-opacity="0.55"/>
+        <text x="76" y="19.5" text-anchor="middle" fill="#7DD3FC">AI AGENTS &amp; LLMs</text>
+
+        <rect x="164" y="0" width="176" height="30" rx="8" fill="#162033" stroke="#E879F9" stroke-opacity="0.55"/>
+        <text x="252" y="19.5" text-anchor="middle" fill="#F0ABFC">PYTHON &amp; TYPESCRIPT</text>
+
+        <rect x="352" y="0" width="150" height="30" rx="8" fill="#162033" stroke="#FACC15" stroke-opacity="0.55"/>
+        <text x="427" y="19.5" text-anchor="middle" fill="#FDE047">VOICE AI / BHARAT</text>
+
+        <rect x="514" y="0" width="174" height="30" rx="8" fill="#162033" stroke="#4ADE80" stroke-opacity="0.55"/>
+        <text x="601" y="19.5" text-anchor="middle" fill="#86EFAC">NEXT.JS • FLUTTER</text>
+
+        <rect x="700" y="0" width="146" height="30" rx="8" fill="#162033" stroke="#818CF8" stroke-opacity="0.55"/>
+        <text x="773" y="19.5" text-anchor="middle" fill="#C7D2FE">DOCKER • DEVTOOLS</text>
+      </g>
+
+      <!-- Terminal status bar -->
+      <g transform="translate(0, 212)">
+        <rect x="0" y="0" width="846" height="42" rx="10" fill="#060A13" stroke="#1E293B" stroke-width="1.5"/>
+        <text x="16" y="26" font-size="13.2" class="mono"><tspan fill="#4ADE80" font-weight="700">$</tspan><tspan fill="#94A3B8"> cat now.json  -&gt;  </tspan><tspan fill="#7DD3FC">{"building": </tspan><tspan fill="#FDE047">"Virtual Slave"</tspan><tspan fill="#7DD3FC">, "mode": </tspan><tspan fill="#F0ABFC">"shipping fast"</tspan><tspan fill="#7DD3FC">, "rm_rf": </tspan><tspan fill="#F87171">false</tspan><tspan fill="#7DD3FC">}</tspan></text>
+        <rect x="818" y="12" width="9" height="18" rx="2" fill="#38BDF8" class="cursor"/>
+      </g>
+    </g>
+  </g>
+
+  <rect x="8" y="8" width="1184" height="354" rx="22" fill="none" stroke="url(#borderGrad)" stroke-width="1.8"/>
+</svg>

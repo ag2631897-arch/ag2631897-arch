@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310" width="1200" height="310" role="img" aria-label="Aryan Gautam developer profile terminal card">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090E1B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="bdr2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#E879F9" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FACC15" stop-opacity="0.5"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Left Panel: aryan.py -->
+  <rect x="8" y="8" width="664" height="294" rx="18" fill="url(#bg2)" stroke="url(#bdr2)" stroke-width="1.5"/>
+  <rect x="8" y="8" width="664" height="38" rx="18" fill="#0B1324"/>
+  <rect x="8" y="28" width="664" height="18" fill="#0B1324"/>
+  <line x1="8" y1="46" x2="672" y2="46" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="32" cy="27" r="5" fill="#EF4444"/>
+  <circle cx="48" cy="27" r="5" fill="#F59E0B"/>
+  <circle cx="64" cy="27" r="5" fill="#22C55E"/>
+  <text x="88" y="31" fill="#94A3B8" font-size="12.5" font-weight="600" class="mono">aryan.py — Developer Spec</text>
+
+  <!-- Line numbers gutter -->
+  <g class="mono" font-size="12.8" fill="#475569" text-anchor="end" transform="translate(42, 74)">
+    <text x="0" y="0">1</text>
+    <text x="0" y="24">2</text>
+    <text x="0" y="48">3</text>
+    <text x="0" y="72">4</text>
+    <text x="0" y="96">5</text>
+    <text x="0" y="120">6</text>
+    <text x="0" y="144">7</text>
+    <text x="0" y="168">8</text>
+    <text x="0" y="192">9</text>
+  </g>
+  <line x1="52" y1="58" x2="52" y2="282" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Indented Python Code -->
+  <g class="mono" font-size="12.8" xml:space="preserve" transform="translate(64, 74)">
+    <text x="0" y="0"><tspan fill="#E879F9">@dataclass</tspan><tspan fill="#94A3B8">(frozen=</tspan><tspan fill="#38BDF8">True</tspan><tspan fill="#94A3B8">)</tspan></text>
+    <text x="0" y="24"><tspan fill="#E879F9">class </tspan><tspan fill="#FDE047" font-weight="700">AryanGautam</tspan><tspan fill="#E2E8F0">:</tspan></text>
+    <text x="24" y="48"><tspan fill="#E2E8F0">handle     = </tspan><tspan fill="#86EFAC">"@ag2631897-arch"</tspan></text>
+    <text x="24" y="72"><tspan fill="#E2E8F0">focus      = (</tspan><tspan fill="#86EFAC">"AI Agents"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#86EFAC">"Voice AI"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#86EFAC">"Full-Stack"</tspan><tspan fill="#E2E8F0">)</tspan></text>
+    <text x="24" y="96"><tspan fill="#E2E8F0">languages  = [</tspan><tspan fill="#7DD3FC">"Python"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#7DD3FC">"TypeScript"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#7DD3FC">"Dart"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#7DD3FC">"SQL"</tspan><tspan fill="#E2E8F0">]</tspan></text>
+    <text x="24" y="120"><tspan fill="#E2E8F0">flagship   = </tspan><tspan fill="#F0ABFC">"virtual-slave"</tspan><tspan fill="#64748B">  # 40 tools, N-model</tspan></text>
+    <text x="24" y="144"><tspan fill="#E2E8F0">philosophy = </tspan><tspan fill="#86EFAC">"The model proposes, the code decides."</tspan></text>
+    <text x="24" y="168"><tspan fill="#E2E8F0">superpower = </tspan><tspan fill="#86EFAC">"Making 4 LLMs agree on one clean diff"</tspan></text>
+    <text x="24" y="192"><tspan fill="#E2E8F0">fun_fact   = </tspan><tspan fill="#FDE047">"Ships fast, tests offline, zero rm -rf"</tspan></text>
+  </g>
+
+  <!-- Right Panel: Highlights / Telemetry -->
+  <rect x="690" y="8" width="502" height="294" rx="18" fill="url(#bg2)" stroke="url(#bdr2)" stroke-width="1.5"/>
+  <rect x="690" y="8" width="502" height="38" rx="18" fill="#0B1324"/>
+  <rect x="690" y="28" width="502" height="18" fill="#0B1324"/>
+  <line x1="690" y1="46" x2="1192" y2="46" stroke="#1E293B" stroke-width="1"/>
+  <text x="712" y="31" fill="#94A3B8" font-size="12.5" font-weight="600" class="mono">highlights.log — Shipped &amp; Verified</text>
+
+  <!-- 4 crisp highlight cards -->
+  <g transform="translate(710, 62)">
+    <rect x="0" y="0" width="462" height="50" rx="11" fill="#111C33" stroke="#38BDF8" stroke-opacity="0.35"/>
+    <rect x="12" y="12" width="6" height="26" rx="3" fill="#38BDF8"/>
+    <text x="30" y="23" fill="#F8FAFC" font-size="14" font-weight="700" class="sans">Virtual Slave — 40-Tool Terminal AI Agent</text>
+    <text x="30" y="40" fill="#94A3B8" font-size="12" class="mono">N-Model Parallel Synthesis • Stdlib AST • 242 Offline Tests</text>
+
+    <rect x="0" y="59" width="462" height="50" rx="11" fill="#111C33" stroke="#FACC15" stroke-opacity="0.35"/>
+    <rect x="12" y="71" width="6" height="26" rx="3" fill="#FACC15"/>
+    <text x="30" y="82" fill="#F8FAFC" font-size="14" font-weight="700" class="sans">ASHA Awaaz — Build for Bharat (Round 2)</text>
+    <text x="30" y="99" fill="#94A3B8" font-size="12" class="mono">Scaler x Wispr Flow • Voice-First Hinglish Health Tech</text>
+
+    <rect x="0" y="118" width="462" height="50" rx="11" fill="#111C33" stroke="#E879F9" stroke-opacity="0.35"/>
+    <rect x="12" y="130" width="6" height="26" rx="3" fill="#E879F9"/>
+    <text x="30" y="141" fill="#F8FAFC" font-size="14" font-weight="700" class="sans">MetaForge &amp; TalentDash — AI Dev &amp; Career Apps</text>
+    <text x="30" y="158" fill="#94A3B8" font-size="12" class="mono">Next.js 15 • Turborepo • Neon Postgres • Groq LLM Pipeline</text>
+
+    <rect x="0" y="177" width="462" height="50" rx="11" fill="#111C33" stroke="#4ADE80" stroke-opacity="0.35"/>
+    <rect x="12" y="189" width="6" height="26" rx="3" fill="#4ADE80"/>
+    <text x="30" y="200" fill="#F8FAFC" font-size="14" font-weight="700" class="sans">Full-Stack Polyglot — Web, Mobile &amp; ML</text>
+    <text x="30" y="217" fill="#94A3B8" font-size="12" class="mono">TypeScript • Python • Flutter/Dart • WebSockets • Docker</text>
+  </g>
+</svg>
